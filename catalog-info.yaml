@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: BS-my-app
+  title: BS-My App
+  annotations:
+    'backstage.io/techdocs-ref': dir:.
+spec:
+  type: service
+  lifecycle: BS-experimental
+  owner: BS-team-a
+  category: BS-service
+  application: BS-my-application
